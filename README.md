@@ -1,4 +1,4 @@
-# TRIIBE Reports Page — Next.js + Tailwind
+# TRIIBE Reports Page — Next.js + TypeScript + Tailwind
 
 The TRIIBE Index: a live data dashboard for next-gen nonprofit founders worldwide.
 
