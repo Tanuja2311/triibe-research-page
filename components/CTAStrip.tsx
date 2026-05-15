@@ -22,7 +22,7 @@ const PANELS = [
 export default function CTAStrip() {
   return (
     <section className="bg-[#1B3A2D] py-16">
-      <div className="mx-auto max-w-7xl px-8">
+      <div className="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           {PANELS.map(({ headline, body, cta, href }) => (
             <div

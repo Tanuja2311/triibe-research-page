@@ -20,7 +20,7 @@ export default function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 w-full bg-[#1B3A2D]">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-8 py-4">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 md:px-10 lg:px-16 py-4">
         {/* Logo */}
         <a href="https://www.triibe.org/" className="shrink-0">
           <Image
@@ -71,7 +71,7 @@ export default function Navbar() {
 
       {/* Mobile dropdown */}
       {menuOpen && (
-        <div className="border-t border-white/20 bg-[#1B3A2D] px-8 pb-6 pt-4 lg:hidden">
+        <div className="border-t border-white/20 bg-[#1B3A2D] px-6 md:px-10 lg:px-16 pb-6 pt-4 lg:hidden">
           <div className="flex flex-col gap-4">
             {NAV_LINKS.map(({ label, href, active }) => (
               <a

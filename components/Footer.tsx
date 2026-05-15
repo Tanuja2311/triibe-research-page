@@ -33,8 +33,8 @@ const SOCIALS = [
 
 export default function Footer() {
   return (
-    <footer className="bg-white px-8 pb-8 pt-16">
-      <div className="mx-auto max-w-7xl">
+    <footer className="bg-white pb-8 pt-16">
+      <div className="mx-auto max-w-7xl px-6 md:px-10 lg:px-16">
         {/* Top: wordmark + link columns */}
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2">
           {/* Left */}

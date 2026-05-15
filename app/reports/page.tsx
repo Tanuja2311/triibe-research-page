@@ -167,7 +167,7 @@ export default function ReportsPage() {
 
       <main className="min-h-screen bg-white font-sans">
         {/* Hero */}
-        <div className="mx-auto max-w-7xl px-8 py-16">
+        <div className="mx-auto max-w-7xl px-6 md:px-10 lg:px-16 py-16">
           <p className="mb-2 text-xs font-bold uppercase tracking-[0.25em] text-[#1A6B3C]">TRIIBE</p>
           <h1 className="mb-4 text-5xl font-bold tracking-tight text-[#111111]">Reports</h1>
           <p className="max-w-xl text-lg text-[#888888]">
@@ -177,7 +177,7 @@ export default function ReportsPage() {
 
         {/* Sticky filter bar */}
         <div className="sticky top-[73px] z-40 border-y border-[#E0E0E0] bg-[#F5F5F5]">
-          <div className="mx-auto max-w-7xl px-8 py-4">
+          <div className="mx-auto max-w-7xl px-6 md:px-10 lg:px-16 py-4">
             <div className="flex flex-wrap gap-4">
               <FilterSelect label="Region"               value={filters.region}       options={REGIONS}                        onChange={set("region")} />
               <FilterSelect label="Budget"               value={filters.budget}       options={BUDGETS}                        onChange={set("budget")} />
@@ -196,7 +196,7 @@ export default function ReportsPage() {
           </div>
         </div>
 
-        <div className="mx-auto max-w-7xl space-y-12 px-8 py-10">
+        <div className="mx-auto max-w-7xl space-y-12 px-6 md:px-10 lg:px-16 py-10">
           {/* Stat cards */}
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
             {[
