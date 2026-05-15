@@ -18,7 +18,7 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-[#E0E0E0] bg-white">
+    <nav className="sticky top-0 z-50 w-full border-b border-[#E5E5E5] bg-white">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-8 py-4">
         {/* Logo */}
         <a href="https://www.triibe.org/" className="shrink-0">
@@ -50,13 +50,13 @@ export default function Navbar() {
         <div className="hidden items-center gap-3 lg:flex">
           <a
             href="https://donate.rayzeapp.com/orgs/tIbe07j0XKkLQezHHXoz"
-            className="rounded-full border border-[#1A6B3C] px-4 py-1.5 text-sm text-[#1A6B3C] transition-colors hover:bg-[#EAF3DE]"
+            className="rounded-full border-[1.5px] border-[#1A6B3C] bg-transparent px-4 py-1.5 text-sm text-[#1A6B3C] transition-colors hover:bg-[#EAF3DE]"
           >
             Donate
           </a>
           <a
             href="https://www.triibe.org/apply"
-            className="rounded-full bg-[#1A6B3C] px-4 py-1.5 text-sm text-white transition-colors hover:bg-[#0F4A2A]"
+            className="rounded-full bg-[#1A6B3C] px-4 py-1.5 text-sm text-white transition-colors hover:bg-[#145530]"
           >
             Apply
           </a>
@@ -76,7 +76,7 @@ export default function Navbar() {
 
       {/* Mobile dropdown */}
       {menuOpen && (
-        <div className="border-t border-[#E0E0E0] bg-white px-8 pb-6 pt-4 lg:hidden">
+        <div className="border-t border-[#E5E5E5] bg-white px-8 pb-6 pt-4 lg:hidden">
           <div className="flex flex-col gap-4">
             {NAV_LINKS.map(({ label, href, active }) => (
               <a
@@ -93,13 +93,13 @@ export default function Navbar() {
             <div className="mt-2 flex flex-col gap-3">
               <a
                 href="https://donate.rayzeapp.com/orgs/tIbe07j0XKkLQezHHXoz"
-                className="rounded-full border border-[#1A6B3C] px-4 py-2 text-center text-sm text-[#1A6B3C] hover:bg-[#EAF3DE]"
+                className="rounded-full border-[1.5px] border-[#1A6B3C] bg-transparent px-4 py-2 text-center text-sm text-[#1A6B3C] hover:bg-[#EAF3DE]"
               >
                 Donate
               </a>
               <a
                 href="https://www.triibe.org/apply"
-                className="rounded-full bg-[#1A6B3C] px-4 py-2 text-center text-sm text-white hover:bg-[#0F4A2A]"
+                className="rounded-full bg-[#1A6B3C] px-4 py-2 text-center text-sm text-white hover:bg-[#145530]"
               >
                 Apply
               </a>
