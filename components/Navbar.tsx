@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import Link from "next/link";
 
 const NAV_LINKS = [
   { label: "Home",        href: "https://www.triibe.org/" },
@@ -14,11 +13,13 @@ const NAV_LINKS = [
   { label: "About us",    href: "https://www.triibe.org/about" },
 ];
 
+const BTN = "rounded border-[1.5px] border-white bg-transparent px-5 py-2 text-sm text-white transition-colors hover:bg-white/10";
+
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="sticky top-0 z-50 w-full border-b border-[#E5E5E5] bg-white">
+    <nav className="sticky top-0 z-50 w-full bg-[#1B3A2D]">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-8 py-4">
         {/* Logo */}
         <a href="https://www.triibe.org/" className="shrink-0">
@@ -37,8 +38,8 @@ export default function Navbar() {
             <a
               key={label}
               href={href}
-              className={`text-sm transition-colors hover:text-[#1A6B3C] ${
-                active ? "font-semibold text-[#1A6B3C]" : "text-[#111111]"
+              className={`text-sm transition-colors hover:text-white/80 ${
+                active ? "font-bold text-white" : "text-white"
               }`}
             >
               {label}
@@ -48,16 +49,10 @@ export default function Navbar() {
 
         {/* Desktop right buttons */}
         <div className="hidden items-center gap-3 lg:flex">
-          <a
-            href="https://donate.rayzeapp.com/orgs/tIbe07j0XKkLQezHHXoz"
-            className="rounded-full border-[1.5px] border-[#1A6B3C] bg-transparent px-4 py-1.5 text-sm text-[#1A6B3C] transition-colors hover:bg-[#EAF3DE]"
-          >
+          <a href="https://donate.rayzeapp.com/orgs/tIbe07j0XKkLQezHHXoz" className={BTN}>
             Donate
           </a>
-          <a
-            href="https://www.triibe.org/apply"
-            className="rounded-full bg-[#1A6B3C] px-4 py-1.5 text-sm text-white transition-colors hover:bg-[#145530]"
-          >
+          <a href="https://www.triibe.org/apply" className={BTN}>
             Apply
           </a>
         </div>
@@ -68,39 +63,33 @@ export default function Navbar() {
           onClick={() => setMenuOpen(o => !o)}
           aria-label="Toggle menu"
         >
-          <span className={`block h-0.5 w-6 bg-[#111111] transition-all ${menuOpen ? "translate-y-2 rotate-45" : ""}`} />
-          <span className={`block h-0.5 w-6 bg-[#111111] transition-all ${menuOpen ? "opacity-0" : ""}`} />
-          <span className={`block h-0.5 w-6 bg-[#111111] transition-all ${menuOpen ? "-translate-y-2 -rotate-45" : ""}`} />
+          <span className={`block h-0.5 w-6 bg-white transition-all ${menuOpen ? "translate-y-2 rotate-45" : ""}`} />
+          <span className={`block h-0.5 w-6 bg-white transition-all ${menuOpen ? "opacity-0" : ""}`} />
+          <span className={`block h-0.5 w-6 bg-white transition-all ${menuOpen ? "-translate-y-2 -rotate-45" : ""}`} />
         </button>
       </div>
 
       {/* Mobile dropdown */}
       {menuOpen && (
-        <div className="border-t border-[#E5E5E5] bg-white px-8 pb-6 pt-4 lg:hidden">
+        <div className="border-t border-white/20 bg-[#1B3A2D] px-8 pb-6 pt-4 lg:hidden">
           <div className="flex flex-col gap-4">
             {NAV_LINKS.map(({ label, href, active }) => (
               <a
                 key={label}
                 href={href}
                 onClick={() => setMenuOpen(false)}
-                className={`text-sm transition-colors hover:text-[#1A6B3C] ${
-                  active ? "font-semibold text-[#1A6B3C]" : "text-[#111111]"
+                className={`text-sm transition-colors hover:text-white/80 ${
+                  active ? "font-bold text-white" : "text-white"
                 }`}
               >
                 {label}
               </a>
             ))}
             <div className="mt-2 flex flex-col gap-3">
-              <a
-                href="https://donate.rayzeapp.com/orgs/tIbe07j0XKkLQezHHXoz"
-                className="rounded-full border-[1.5px] border-[#1A6B3C] bg-transparent px-4 py-2 text-center text-sm text-[#1A6B3C] hover:bg-[#EAF3DE]"
-              >
+              <a href="https://donate.rayzeapp.com/orgs/tIbe07j0XKkLQezHHXoz" className={`${BTN} text-center`}>
                 Donate
               </a>
-              <a
-                href="https://www.triibe.org/apply"
-                className="rounded-full bg-[#1A6B3C] px-4 py-2 text-center text-sm text-white hover:bg-[#145530]"
-              >
+              <a href="https://www.triibe.org/apply" className={`${BTN} text-center`}>
                 Apply
               </a>
             </div>
